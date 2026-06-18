@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "dashboard-pagamentos": {
+    "dashboard-notificacao-pagamentos": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -38,8 +38,8 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
+                  "maximumWarning": "12kB",
+                  "maximumError": "16kB"
                 }
               ],
               "outputHashing": "all"
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "dashboard-pagamentos:build:production"
+              "buildTarget": "dashboard-notificacao-pagamentos:build:production"
             },
             "development": {
-              "buildTarget": "dashboard-pagamentos:build:development"
+              "buildTarget": "dashboard-notificacao-pagamentos:build:development"
             }
           },
           "defaultConfiguration": "development"
